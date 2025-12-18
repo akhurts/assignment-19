@@ -1,0 +1,141 @@
+*{
+    font-size: 18px;
+    font-weight: 600;
+    font-family: sans-serif;
+}
+.header{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    gap:80px;
+    margin: 0 auto;
+    margin-top: 30px;
+}
+nav ul{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap:30px;
+    color: hsl(233, 8%, 62%);
+    font-size: 18px;
+    font-weight: 600;
+    font-family: sans-serif;
+}
+.bttn{
+    width:180px;
+    height:40px;
+    border-radius: 999px;
+    border: none;
+    color: white;
+    font-size: 18px;
+    cursor: pointer;
+    background: linear-gradient(
+    to right,
+    hsl(136, 64%, 51%), 
+    hsl(192, 69%, 51%) 
+  );
+    text-align: center;
+}
+.left-side h2{
+    font-size:55px;
+    color:hsl(233, 26%, 24%);
+    max-width:599px;
+}
+.left-side p{
+    max-width:499px;
+    color: hsl(233, 8%, 62%);
+    font-size:25px;
+}
+/* background shape */
+.ph1 {
+  position: absolute;
+  top: -100px;
+  right: -200px;
+  z-index: 1;
+}
+
+.ph1 img {
+  width: 1000px;
+}
+
+/* phones image */
+.ph2 {
+  position: absolute;
+  top: -40px;
+  right: -60px;
+  z-index: 2;              /* on top */
+}
+
+.ph2 img {
+  width: 600px;
+}
+.hero {
+  display: flex; 
+  gap:50px;
+  justify-content: center; 
+  align-items: center;
+  margin: 30px;
+
+}
+
+/* left content stays centered */
+.left-side {
+  margin:0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 35px;
+  margin-left: 90px;
+}
+
+/* right visuals touch screen edge */
+.right-side {
+  position: relative;
+  width: 100vw;       /* viewport-based */
+  height: 600px;
+  overflow:hidden;
+
+}
+.pg1{
+    background-color: hsl(220, 16%, 96%);
+}
+.unified{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap:30px;
+    width: max-content;
+    margin: 0 auto;
+
+}
+.box{
+    display: flex;
+    flex-direction: column;
+    width:230px;
+    height:260px;
+    gap:20px;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+.pg2 h2{
+    font-size:35px;
+    color: hsl(233, 26%, 24%);
+    margin-left: 120px;
+}
+.title{
+    font-size:20px;
+    color: hsl(233, 8%, 62%);
+    margin-left: 120px;
+    margin-top: 30px;
+}
+.box h4{
+    font-size: 25px;
+    color: hsl(233, 8%, 62%);
+    text-align: start;
+}
+.box p {
+    font-size: 15px;
+    color: hsl(233, 8%, 62%);
+    text-align: start;
+}
